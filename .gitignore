@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Hayabusa binary + bundled rules (installed via install-hayabusa.sh; not redistributed)
+hayabusa/
+
+# Sample EVTX files (download from sbousseaden/EVTX-ATTACK-SAMPLES; not redistributed)
+samples/
+
+# Per-machine Claude Code settings (path-specific permission allowlist)
+.claude/settings.local.json
+
+# Output artifacts from past sessions
+credential_access_rules.json
+*.pptx
+*.pdf
+
+# OS junk
+.DS_Store
